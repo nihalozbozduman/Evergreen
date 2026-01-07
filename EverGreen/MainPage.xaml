@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EverGreen.MainPage"
+             BackgroundColor="#F7FBF7">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30" VerticalOptions="Center">
+
+            <Label Text="Hoş Geldin! 🌿"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="#2D4F1E"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Bitkilerini bugün kontrol ettin mi?"
+                   FontSize="18"
+                   TextColor="#5A7D4A"
+                   HorizontalOptions="Center" />
+
+            
+
+            <Button x:Name="BtnMyPlants"
+                    Text="Bitkilerim"
+                    FontSize="20"
+                    FontAttributes="Bold"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    CornerRadius="15"
+                    HeightRequest="60"
+                    Clicked="OnMyPlantsClicked" />
+
+            
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

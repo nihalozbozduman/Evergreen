@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EverGreen.MyPlantsPag"
+             Title="EverGreen - Bitkilerim">
+
+    <AbsoluteLayout>
+        <VerticalStackLayout Padding="20" Spacing="15" AbsoluteLayout.LayoutBounds="0,0,1,1" AbsoluteLayout.LayoutFlags="All">
+
+            <Button Text="+" Clicked="OnAddClicked" WidthRequest="60" HeightRequest="60" 
+                    BackgroundColor="Green" TextColor="White" CornerRadius="10" HorizontalOptions="Start" />
+
+            <Label Text="Benim Bahçem" FontSize="26" FontAttributes="Bold" />
+
+            <VerticalStackLayout x:Name="PlantsContainer" Spacing="10" />
+
+        </VerticalStackLayout>
+
+        <Frame x:Name="PlantPickerPanel" IsVisible="False" BackgroundColor="White" Padding="20" CornerRadius="20"
+               AbsoluteLayout.LayoutBounds="0.5, 0.5, 0.8, 0.5" AbsoluteLayout.LayoutFlags="All">
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Bitki Seç" HorizontalOptions="Center" FontAttributes="Bold" />
+                <Button Text="Aloe Vera" Clicked="OnPlantAdded" />
+                <Button Text="Kaktüs" Clicked="OnPlantAdded" />
+                <Button Text="Orkide" Clicked="OnPlantAdded" />
+                <Button Text="Vazgeç" Clicked="OnCloseClicked" BackgroundColor="Red" />
+            </VerticalStackLayout>
+        </Frame>
+    </AbsoluteLayout>
+</ContentPage>
